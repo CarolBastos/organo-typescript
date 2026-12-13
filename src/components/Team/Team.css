@@ -7,8 +7,8 @@
 
 .team h3 {
   font-size: clamp(1.5rem, 5vw, 2rem);
-  font-family: "Prata", Georgia, serif;
-  font-weight: 400;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
   border-bottom: 4px solid;
   display: inline-block;
   padding-bottom: 0.5rem;
