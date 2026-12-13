@@ -1,11 +1,11 @@
 .input {
-  margin: 24px 0;
+  margin: 1.5rem 0;
 }
 
 .input label {
   display: block;
   margin-bottom: 8px;
-  font-size: 24px;
+  font-size: 1rem;
 }
 
 .input input {
@@ -13,12 +13,28 @@
   box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.06);
   width: 100%;
   border: none;
-  font-size: 24px;
-  padding: 24px;
+  font-size: 1rem;
+  padding: 1rem;
   box-sizing: border-box;
 }
 
 .input-color input {
   padding: 5px 24px;
   height: 40px;
+}
+
+.input input {
+  font-family: inherit;
+  min-height: 3rem;
+}
+
+@media (min-width: 768px) {
+  .input label {
+    font-size: 1.5rem;
+  }
+
+  .input input {
+    font-size: 1.5rem;
+    padding: 1.5rem;
+  }
 }

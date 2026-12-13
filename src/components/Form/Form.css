@@ -1,14 +1,28 @@
 .section-form {
   display: flex;
-  gap: 24px;
-  flex-wrap: wrap;
-  justify-content: center;
-  margin: 80px 50px;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin: 2.5rem 1rem;
 }
+
 .section-form form {
   background-color: #f2f2f2;
   border-radius: 20px;
-  padding: 36px 64px;
-  flex: 1;
+  padding: 1.5rem 1.25rem;
   box-shadow: 8px 8px 16px rgba(0, 0, 0, 0.08);
+  min-width: 0;
+}
+
+@media (min-width: 768px) {
+  .section-form {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 5rem 3.125rem;
+  }
+
+  .section-form form {
+    flex: 1 1 26rem;
+    padding: 2.25rem 4rem;
+  }
 }

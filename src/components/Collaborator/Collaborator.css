@@ -1,6 +1,6 @@
 .colaborator {
   position: relative;
-  width: 280px;
+  width: min(100%, 280px);
 }
 
 .colaborator .header {
@@ -39,6 +39,6 @@
 
 .delete {
   position: absolute;
-  right: -10px;
-  top: -10px;
+  right: 0.25rem;
+  top: 0.25rem;
 }

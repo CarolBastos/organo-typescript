@@ -1,15 +1,26 @@
 .button {
   background-color: #6278f7;
   border-radius: 10px;
+  font-family: inherit;
   font-weight: 700;
-  font-size: 19px;
-  padding: 32px;
+  font-size: 1.125rem;
+  padding: 1rem 1.5rem;
+  min-height: 3rem;
+  width: 100%;
   border: none;
   cursor: pointer;
   color: #fff;
-  margin: 32px 0;
+  margin: 2rem 0;
 }
 
 .button:hover {
   color: #95ffd4;
+}
+
+@media (min-width: 768px) {
+  .button {
+    width: auto;
+    font-size: 1.1875rem;
+    padding: 2rem;
+  }
 }
